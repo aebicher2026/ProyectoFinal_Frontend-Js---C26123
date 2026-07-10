@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "nombre": "PIN ALLAN SMILING FRIENDS",
+    "precio": 2500,
+    "img": "img/Allan Pin.png"
+  },
+  {
+    "id": "2",
+    "nombre": "PIN PIM SMILING FRIENDS",
+    "precio": 2500,
+    "img": "img/Pim Pin.png"
+  },
+  {
+    "id": "3",
+    "nombre": "PIN BOSS SMILING FRIENDS",
+    "precio": 2500,
+    "img": "img/Boss Pin.png"
+  },
+  {
+    "id": "4",
+    "nombre": "PIN CHARLIE SMILING FRIENDS",
+    "precio": 2500,
+    "img": "img/Charlie Pin.png"
+  },
+  {
+    "id": "5",
+    "nombre": "PIN GLEP SMILING FRIENDS",
+    "precio": 2500,
+    "img": "img/Glep Pin.png"
+  },
+   {
+    "id": "6",
+    "nombre": "PIN HORNET SILKSONG",
+    "precio": 1500,
+    "img": "img/Hornet Pin 32mm.png"
+  },
+   {
+    "id": "7",
+    "nombre": "Llavero Foxy",
+    "precio": 6000,
+    "img": "img/llavero foxy.jpg"
+  },
+   {
+    "id": "8",
+    "nombre": "Llavero Omori",
+    "precio": 6000,
+    "img": "img/llavero omori.jpg"
+  },
+   {
+    "id": "9",
+    "nombre": "Llavero Tyler",
+    "precio": 6000,
+    "img": "img/llavero tyler.jpg"
+  },
+   {
+    "id": "10",
+    "nombre": "Llavero Keith",
+    "precio": 6000,
+    "img": "img/llavero keith.jpg"
+  }
+]
